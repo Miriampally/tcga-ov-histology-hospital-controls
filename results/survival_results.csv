@@ -1,0 +1,5 @@
+model,c_index,perm_p,null_975
+CT features (all),0.525,0.356,0.632
+site only,0.554,0.149,0.605
+stage only (advanced vs early),0.563,0.099,0.606
+CT within-site,0.467,0.604,0.633

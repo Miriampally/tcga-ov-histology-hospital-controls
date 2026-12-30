@@ -1,0 +1,11 @@
+numpy
+pandas
+scikit-learn
+requests
+torch
+torchvision
+pillow
+openslide-bin
+openslide-python
+lifelines
+pydicom

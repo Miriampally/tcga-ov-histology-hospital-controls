@@ -1,0 +1,9 @@
+model,test,auc_or_diff,null_975,p
+slide only,B,0.491,0.677,0.438
+slide only,C,0.377,0.713,0.915
+CT only,B,0.575,0.695,0.254
+CT only,C,0.629,0.719,0.139
+slide + CT,B,0.553,0.689,0.239
+slide + CT,C,0.509,0.731,0.498
+fused - slide,B,0.062,,0.209
+fused - slide,C,0.132,,0.07
